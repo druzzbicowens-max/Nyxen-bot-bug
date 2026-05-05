@@ -1,0 +1,24 @@
+{
+  "name": "𝗗𝗮𝗻𝗴𝗲𝗿𝗼𝘂𝘀 𝗕𝘂𝗴",
+  "version": "1.0.0",
+  "description": "𝗗𝗮𝗻𝗴𝗲𝗿𝗼𝘂𝘀 𝗯𝘂𝗴 𝗽𝗿𝗼",
+  "main": "index.js",
+  "scripts": {
+    "start": "node RilzX7.js"
+  },
+  "author": "𝗗𝗿𝘂𝘇𝘇 𝗗𝗲𝘃",
+  "license": "MIT",
+  "dependencies": {
+    "@whiskeysockets/baileys": "github:RILLYZY/bails",
+    "telegraf": "^4.12.2",
+    "pino": "^7.0.5",
+    "crypto": "latest",
+    "chalk": "^4.1.2",
+    "axios": "^0.24.0",
+    "node-fetch": "^2.6.7",
+    "fs": "latest"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

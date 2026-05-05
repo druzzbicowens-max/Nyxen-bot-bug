@@ -1,0 +1,4 @@
+module.exports = {
+  BOT_TOKEN: "7768886662:AAF4GPInEcFi4Pyaouko1qUwwYQdDSvOUR8",
+  OWNER_ID: 8641512967
+}
